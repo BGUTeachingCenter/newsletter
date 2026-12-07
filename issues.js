@@ -5,7 +5,6 @@ window.newsletters = [
     title: 'הערכה בעידן ה־AI וכלים להוראה',
     description: 'סדנאות העשרה, הערכת עבודות בעידן הבינה המלאכותית, שימוש ב־Wooclap ואולפן הווידאו של האוניברסיטה.',
     reader: 'issues/2026-11.html',
-    theme: 'mint',
   },
   {
     id: '2026-10',
@@ -21,6 +20,6 @@ window.newsletters = [
     title: 'משובי הוראה ונוכחות בכיתה',
     description: 'היכרות עם משובוט, דרכים להגברת נוכחות בכיתה, פודטראק בהובלת סטודנטים וייעוץ אישי למרצים.',
     reader: 'issues/2026-05.html',
-    theme: 'lilac',
+    theme: 'rose',
   },
 ];

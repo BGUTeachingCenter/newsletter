@@ -56,7 +56,7 @@ function renderArchive() {
   }
   for (const issue of matches) {
     const card = element('article', '', 'card');
-    const date = element('div', '', 'date ' + (issue.theme || 'mint'));
+    const date = element('div', '', issue.theme ? 'date ' + issue.theme : 'date');
     const [monthName, yearName] = issueDate(issue).split(' ');
     date.append(element('strong', monthName), element('span', yearName));
     const content = element('div', '', 'card-content');
