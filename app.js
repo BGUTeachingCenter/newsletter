@@ -56,9 +56,14 @@ function renderArchive() {
   }
   for (const issue of matches) {
     const card = element('article', '', 'card');
-    const title = element('h3');
-    title.append(link('ניוזלטר ' + issueDate(issue), '#issue=' + issue.id, 'issue-link'));
-    card.append(title);
+    const [monthName, yearName] = issueDate(issue).split(' ');
+    const date = element('time', '', 'issue-date');
+    date.dateTime = issue.date;
+    date.append(element('strong', monthName), element('span', yearName));
+    const title = element('h3', issue.title);
+    const open = link('לקריאת הגיליון', '#issue=' + issue.id, 'issue-link');
+    open.setAttribute('aria-label', 'לקריאת הגיליון של ' + issueDate(issue));
+    card.append(date, title, open);
     list.append(card);
   }
 }

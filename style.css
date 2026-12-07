@@ -56,10 +56,41 @@ h2 { margin: 0; font-size: clamp(1.55rem, 3.2vw, 2.1rem); line-height: 1.4; }
 .filters label { display: grid; gap: 4px; font-size: .9rem; font-weight: 600; }
 select { min-width: 133px; color: var(--ink); border: 1px solid #cda38e; background: white linear-gradient(45deg, transparent 50%, #815141 50%) left 12px center / 5px 5px no-repeat; appearance: none; padding: 9px 12px 9px 25px; border-radius: 8px; }
 .issues { display: grid; gap: 12px; }
-.card { border: 1px solid var(--line); background: #fff; border-radius: 12px; }
+.card {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 14px;
+}
+.issue-date {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 2px;
+  min-height: 76px;
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  line-height: 1.25;
+}
+.issue-date strong { font-size: 1.25rem; }
+.issue-date span { font-size: .9rem; }
 .card h3 { font-size: 1.1rem; line-height: 1.45; margin: 0; }
-.issue-link { display: block; padding: 15px 19px; text-decoration: none; border-radius: inherit; }
-.issue-link:hover { color: #862e21; text-decoration: underline; }
+.issue-link {
+  justify-self: start;
+  padding: 9px 14px;
+  border: 1px solid #c99a83;
+  border-radius: 8px;
+  background: #fff0df;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.issue-link:hover { background: var(--accent-soft); }
 .empty button { font-weight: 650; padding: 9px 14px; border-radius: 8px; border: 1px solid #c99a83; background: #fff0df; color: var(--ink); }
 .empty button:hover { background: var(--accent-soft); }
 .empty { padding: 32px; background: white; border: 1px solid var(--line); border-radius: 14px; text-align: center; }
@@ -80,4 +111,8 @@ footer { border-top: 1px solid var(--line); padding-block: 23px; color: var(--mu
   .intro p:last-child { font-size: 1rem; }
   .archive { padding-block: 32px 42px; }
   .archive-head { align-items: start; flex-direction: column; gap: 13px; }
+  .card { grid-template-columns: minmax(76px, 24%) minmax(0, 1fr); gap: 7px 12px; padding: 12px; }
+  .issue-date { grid-row: span 2; align-self: stretch; }
+  .issue-date strong { font-size: 1rem; }
+  .issue-link { padding: 7px 11px; font-size: .9rem; }
 }
