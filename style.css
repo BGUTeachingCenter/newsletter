@@ -77,6 +77,13 @@ select { min-width: 133px; color: var(--ink); border: 1px solid #cda38e; backgro
   background: var(--accent-soft);
   line-height: 1.25;
 }
+.issue-date[datetime$="-03"] { background: #ddd5ec; }
+.issue-date[datetime$="-04"] { background: #f4d9b7; }
+.issue-date[datetime$="-05"] { background: #f1c7b6; }
+.issue-date[datetime$="-06"] { background: #e1e4c0; }
+.issue-date[datetime$="-07"] { background: #ecd0db; }
+.issue-date[datetime$="-09"] { background: #efc69f; }
+.issue-date[datetime$="-10"] { background: #f2dfa8; }
 .issue-date strong { font-size: 1.25rem; }
 .issue-date span { font-size: .9rem; }
 .card h3 { font-size: 1.1rem; line-height: 1.45; margin: 0; }
