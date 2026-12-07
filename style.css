@@ -31,22 +31,15 @@ button, select, a { touch-action: manipulation; }
 }
 .campus {
   position: absolute;
-  inset: 0;
+  inset: 0 auto 0 0;
   z-index: -1;
-  width: 100%;
+  width: 60%;
   height: 100%;
   object-fit: cover;
   object-position: center 45%;
 }
 .hero-inner { min-height: clamp(320px, 32vw, 455px); display: flex; align-items: center; padding-block: 28px; }
-.intro {
-  width: min(100%, 470px);
-  padding: clamp(23px, 3.3vw, 43px);
-  background: #fff5e7;
-  border: 1px solid #b75738;
-  border-inline-start: 5px solid #b75738;
-  box-shadow: 7px 7px 0 #852e2440;
-}
+.intro { width: min(36vw, 470px); }
 .eyebrow { display: flex; align-items: center; gap: 10px; color: #9d3821; font-weight: 700; margin: 0 0 12px; }
 .eyebrow::before { content: ''; width: 22px; height: 2px; background: #c45732; }
 h1 { color: #862e21; font-size: clamp(2.15rem, 4.4vw, 3.6rem); line-height: 1.24; margin: 0 0 17px; font-weight: 750; }
@@ -83,8 +76,8 @@ footer { border-top: 1px solid var(--line); padding-block: 23px; color: var(--mu
 @media (max-width: 620px) {
   .wrap { width: calc(100% - 32px); }
   .masthead { min-height: 66px; }
-  .campus { position: static; display: block; height: clamp(140px, 34vw, 210px); }
-  .hero-inner { min-height: auto; padding-block: 18px 24px; }
+  .campus { position: static; display: block; width: 100%; height: clamp(140px, 34vw, 210px); }
+  .hero-inner { min-height: auto; padding-block: 26px 32px; }
   .intro { width: 100%; }
   .intro p:last-child { font-size: 1rem; }
   .archive { padding-block: 32px 42px; }
