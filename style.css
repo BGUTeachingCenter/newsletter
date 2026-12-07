@@ -39,7 +39,7 @@ button, select, a { touch-action: manipulation; }
 .intro {
   width: min(100%, 470px);
   padding: clamp(24px, 5vw, 43px);
-  background: #fbf5e7;
+  background: rgb(255 255 255 / 87%);
   border: 1px solid #bc5a37;
   border-inline-start: 5px solid #af593d;
   box-shadow: 7px 7px 0 rgb(144 64 39 / 28%);
