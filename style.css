@@ -26,7 +26,7 @@ button, select, a { touch-action: manipulation; }
 .hero {
   position: relative;
   isolation: isolate;
-  background: #efc694;
+  background: #fff;
   border-bottom: 5px double #a64029;
 }
 .campus {
@@ -83,7 +83,6 @@ footer { border-top: 1px solid var(--line); padding-block: 23px; color: var(--mu
 @media (max-width: 620px) {
   .wrap { width: calc(100% - 32px); }
   .masthead { min-height: 66px; }
-  .hero { background: #f6dac0; }
   .campus { position: static; display: block; height: clamp(140px, 34vw, 210px); }
   .hero-inner { min-height: auto; padding-block: 18px 24px; }
   .intro { width: 100%; }
